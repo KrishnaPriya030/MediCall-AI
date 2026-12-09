@@ -1,8 +1,0 @@
-# Python virtual environments
-.venv/
-venv/
-
-# Python and pytest artifacts
-__pycache__/
-.pytest_cache/
-*.py[cod]
